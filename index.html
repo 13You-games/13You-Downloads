@@ -3,59 +3,182 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>13 You Games - Download APK</title>
+  <title>13 You Games - Official APK Download</title>
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0b0f19;
-      color: #fff;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, #17233c 0%, #090d16 75%);
+      color: #ffffff;
       display: flex;
       justify-content: center;
       align-items: center;
       min-height: 100vh;
-      padding: 20px;
+      padding: 18px;
     }
-    .box {
-      max-width: 420px;
+    .card {
+      max-width: 410px;
       width: 100%;
-      background: #141b2d;
-      border: 1px solid #25324d;
-      border-radius: 16px;
-      padding: 26px;
+      background: linear-gradient(180deg, #151e33 0%, #0f1626 100%);
+      border: 1.5px solid #2b3b5e;
+      border-radius: 22px;
+      padding: 26px 22px;
       text-align: center;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
     }
-    h1 { margin: 0 0 10px; font-size: 26px; }
-    p { color: #b7c4d6; font-size: 14px; line-height: 1.5; }
-    .btn {
+    .badge-top {
+      display: inline-block;
+      background: rgba(255, 193, 7, 0.14);
+      color: #ffd54f;
+      border: 1px solid rgba(255, 193, 7, 0.4);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      padding: 3px;
+      background: linear-gradient(135deg, #ffd700, #ff8c00);
+      box-shadow: 0 8px 24px rgba(255, 183, 0, 0.28);
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 19px;
       display: block;
-      margin: 22px 0;
-      padding: 15px;
-      background: #0072ff;
-      color: #fff;
+      background: #0b0f19;
+    }
+    h1 {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+    .sub-tag {
+      color: #8fa3c4;
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid #22304d;
+      border-radius: 14px;
+      padding: 10px 8px;
+      margin-bottom: 18px;
+    }
+    .stat-item strong {
+      display: block;
+      font-size: 14px;
+      color: #ffffff;
+    }
+    .stat-item span {
+      font-size: 11px;
+      color: #8fa3c4;
+    }
+    .bonus-banner {
+      background: linear-gradient(90deg, rgba(16, 185, 129, 0.16), rgba(5, 150, 105, 0.08));
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 12px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, #00c853 0%, #009624 100%);
+      color: #ffffff;
       text-decoration: none;
       font-size: 17px;
-      font-weight: bold;
-      border-radius: 12px;
+      font-weight: 800;
+      border-radius: 14px;
+      box-shadow: 0 8px 22px rgba(0, 200, 83, 0.35);
+      transition: transform 0.15s ease;
+    }
+    .btn:active {
+      transform: scale(0.98);
+    }
+    .safe-note {
+      font-size: 11.5px;
+      color: #7d92b5;
+      margin-top: 10px;
+      margin-bottom: 18px;
     }
     .steps {
       text-align: left;
+      background: #0d1322;
+      border: 1px solid #1f2b44;
+      border-radius: 14px;
+      padding: 14px 16px;
       font-size: 13px;
-      color: #9fb0c7;
-      line-height: 1.6;
+      color: #b4c2d8;
+      line-height: 1.7;
+    }
+    .steps-title {
+      color: #ffffff;
+      font-weight: 700;
+      margin-bottom: 6px;
+      font-size: 13.5px;
     }
   </style>
 </head>
 <body>
-  <div class="box">
+  <div class="card">
+    <div class="badge-top">Official Android App</div>
+
+    <div class="logo-wrap">
+      <img src="logo.png" alt="13 You Games Logo" />
+    </div>
+
     <h1>13 You Games</h1>
-    <p>Download official Android APK &amp; get ₹50 welcome bonus on sign-up.</p>
-    <a class="btn" href="https://github.com/13You-games/13You-Downloads/releases/download/v1.0/13yougames.apk" download>Download APK</a>
+    <div class="sub-tag">Andar Bahar &amp; Real-Time Card Action</div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <strong>4.8 ★</strong>
+        <span>Rating</span>
+      </div>
+      <div class="stat-item">
+        <strong>Android</strong>
+        <span>v1.0 APK</span>
+      </div>
+      <div class="stat-item">
+        <strong>100%</strong>
+        <span>Safe &amp; Fast</span>
+      </div>
+    </div>
+
+    <div class="bonus-banner">
+      Get <b>₹50 Welcome Bonus</b> Instantly on Sign-Up!
+    </div>
+
+    <a class="btn" href="https://github.com/13You-games/13You-Downloads/releases/download/v1.0/13yougames.apk" download>
+      ⬇ Download APK Now
+    </a>
+
+    <div class="safe-note">Verified Official Build • Instant UPI Withdrawal</div>
+
     <div class="steps">
-      <strong>Install Steps:</strong><br>
-      1. Tap <b>Download APK</b>.<br>
-      2. Open file &amp; allow <b>Install unknown apps</b>.<br>
-      3. Install, sign up, and play!
+      <div class="steps-title">How to Install:</div>
+      1. Tap <b>Download APK Now</b> above.<br />
+      2. Open the downloaded file &amp; allow <b>Install unknown apps</b>.<br />
+      3. Complete installation, sign up &amp; claim ₹50 bonus!
     </div>
   </div>
 </body>
